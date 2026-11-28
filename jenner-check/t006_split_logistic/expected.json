@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-28T04:23:28.407012Z",
+  "_captured_run_id": "r_3469dc020048444b8ae421dec33c5f4d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.LIFE_INSURANCE_DATA has 80 observations and 20 variables.",
+    "NOTE: OUTMODEL dataset WORK.MODEL written."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

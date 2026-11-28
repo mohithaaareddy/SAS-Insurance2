@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-28T04:23:28.405615Z",
+  "_captured_run_id": "r_26a20aa9d4904c70ba7faa57d1f6f624",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.LIFE_INSURANCE_DATA has 80 observations and 20 variables.",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

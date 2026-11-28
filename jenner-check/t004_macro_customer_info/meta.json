@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_customer_info",
+  "source_file": "Insurance Assignment2.sas",
+  "source_blob_sha": "a5b67a4dc32e71bbb48c9730402d27eae253a449",
+  "source_commit": "9a1005b379735a1d2bedcf29fe10cf03175e12c4",
+  "notes": "Q7: Customer_info macro looked up by the five mobile numbers from the script, on mock rows including those numbers."
+}
