@@ -1,0 +1,37 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for Life+Insurance+Dataset.csv */
+5          data Life_Insurance_data;
+6              infile datalines;
+7              input CustID Churn Cust_Tenure Age Payment_Period :$12. Gender :$6. Cust_Designation :$10. Mobile_num Overall_cust_satisfation_score Product :$10. CC_Satisfation_score EducationField :$16. Cust_MaritalStatus :$10. Cust_Income Agent_Tenure YTD_contact_cnt Due_date_day_cnt Existing_policy_count Miss_due_date_cnt Complaint;
+8          datalines;
+89         ;
+90         run;
+NOTE: DATA WORK.LIFE_INSURANCE_DATA
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: The data set WORK.LIFE_INSURANCE_DATA has 80 observations and 20 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+91
+92         /*Question3: Checks if any variables have missing values, if yes then do treatment?*/
+93         proc means data=Life_Insurance_data nmiss;
+94         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+95
+96
+97
+98
+99         /*Question4: Check summary and percentile distribution of all numerical variables
+100        for churners and non-churners?*/
+101        proc means data=Life_Insurance_data n nmiss min p1 p5 p10 p25 p50 p75 p90 p95 p99 max maxdec=0;
+102        var Age Cust_Tenure Overall_cust_satisfation_score CC_Satisfation_score Cust_Income Agent_Tenure
+103        YTD_contact_cnt Due_date_day_cnt Existing_policy_count Miss_due_date_cnt ;
+104        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

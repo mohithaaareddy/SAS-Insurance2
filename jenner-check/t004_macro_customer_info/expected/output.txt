@@ -1,0 +1,11 @@
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     1
+
+                                       Cust                                        Cust_
+                                Obs     ID     Age    Gender    EducationField    Income
+
+                                 1       1      41    Male      Post_Graduate      41875
+                                 2       2      56    Male      Post_Graduate      19873
+                                 3       3      57    Male      Graduate           52717
+                                 4       4      41    Female    Under_Graduate     54375
+                                 5       5      28    Male      Under_Graduate     43402
+

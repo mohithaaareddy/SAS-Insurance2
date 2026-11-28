@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_reg_vif",
+  "source_file": "Insurance Assignment2.sas",
+  "source_blob_sha": "a5b67a4dc32e71bbb48c9730402d27eae253a449",
+  "source_commit": "9a1005b379735a1d2bedcf29fe10cf03175e12c4",
+  "notes": "Q10: PROC REG with VIF, TOL, COLLIN on mock rows."
+}

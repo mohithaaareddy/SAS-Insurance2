@@ -1,0 +1,55 @@
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     1
+
+                                                  The MEANS Procedure
+
+                                        Variable                          N Miss
+                                        ----------------------------------------
+                                        CustID                                 0
+                                        Churn                                  0
+                                        Cust_Tenure                            0
+                                        Age                                    0
+                                        Mobile_num                             0
+                                        Overall_cust_satisfation_score         0
+                                        CC_Satisfation_score                   0
+                                        Cust_Income                            0
+                                        Agent_Tenure                           0
+                                        YTD_contact_cnt                        0
+                                        Due_date_day_cnt                       0
+                                        Existing_policy_count                  0
+                                        Miss_due_date_cnt                      0
+                                        Complaint                              0
+                                        ----------------------------------------
+
+
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     2
+
+                                                  The MEANS Procedure
+
+    Variable                         N  N Miss       Minimum      1st Pctl      5th Pctl     10th Pctl     25th Pctl
+    ----------------------------------------------------------------------------------------------------------------
+    Age                             80       0            21            21            23            25            32
+    Cust_Tenure                     80       0             1             1             3             4             7
+    Overall_cust_satisfation_score  80       0             1             1             1             1             2
+    CC_Satisfation_score            80       0             1             1             1             1             1
+    Cust_Income                     80       0         16257         16257         18405         19446         28276
+    Agent_Tenure                    80       0             1             1             2             3             6
+    YTD_contact_cnt                 80       0             1             1             2             2             7
+    Due_date_day_cnt                80       0             1             1             2             3             6
+    Existing_policy_count           80       0             1             1             1             1             2
+    Miss_due_date_cnt               80       0             0             0             0             0             1
+    ----------------------------------------------------------------------------------------------------------------
+
+   Variable                           50th Pctl     75th Pctl     90th Pctl     95th Pctl     99th Pctl       Maximum
+   ------------------------------------------------------------------------------------------------------------------
+   Age                                       41            53            56            57            60            60
+   Cust_Tenure                               13            20            26            29            30            30
+   Overall_cust_satisfation_score             3             4             5             5             5             5
+   CC_Satisfation_score                       3             4             5             5             5             5
+   Cust_Income                            39056         54404         57491         58484         59596         59596
+   Agent_Tenure                              12            18            23            23            25            25
+   YTD_contact_cnt                           16            30            34            36            40            40
+   Due_date_day_cnt                          12            19            24            24            25            25
+   Existing_policy_count                      4             5             6             6             6             6
+   Miss_due_date_cnt                          3             4             5             5             5             5
+   ------------------------------------------------------------------------------------------------------------------
+

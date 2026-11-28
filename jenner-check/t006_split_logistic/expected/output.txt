@@ -1,0 +1,194 @@
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                             Churn    Frequency    Percent
+                                             ------------------------------
+                                             0               56     70.00
+                                             1               24     30.00
+
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     2
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                       Input Data Set         LIFE_INSURANCE_DATA
+                                       Random Number Seed     1234               
+                                       Sample Size            24                 
+                                       Selection Probability  0.3                
+                                       Sampling Weight        3.333333           
+                                       Number of Replicates   1                  
+                                       Total Sample Size      24                 
+                                       Output Data Set        TEST               
+
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.TEST              Observations          24
+                          Member Type          DATA                   Variables             21
+                          Engine               PARQUET                Indexes               0
+                          Created              11/28/2026 04:23:15    Deleted Observations  0
+                          Last Modified        11/28/2026 04:23:15    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+ Filename           /tmp/work/r_3469dc020048444b8ae421dec33c5f4d/work/27a10e6f-d237-418e-98c2-5abdbdf67c3d/test.parquet
+ Inode Number       2682736
+ Access Permission  rw-r--r--
+ File Size (bytes)  15565
+
+
+                                              Variables in Creation Order
+
+                                   #    Variable                          Type    Len
+
+                                   1    Replicate                         Num       8
+                                   2    CustID                            Num       8
+                                   3    Churn                             Num       8
+                                   4    Cust_Tenure                       Num       8
+                                   5    Age                               Num       8
+                                   6    Payment_Period                    Char     12
+                                   7    Gender                            Char      6
+                                   8    Cust_Designation                  Char     10
+                                   9    Mobile_num                        Num       8
+                                  10    Overall_cust_satisfation_score    Num       8
+                                  11    Product                           Char     10
+                                  12    CC_Satisfation_score              Num       8
+                                  13    EducationField                    Char     16
+                                  14    Cust_MaritalStatus                Char     10
+                                  15    Cust_Income                       Num       8
+                                  16    Agent_Tenure                      Num       8
+                                  17    YTD_contact_cnt                   Num       8
+                                  18    Due_date_day_cnt                  Num       8
+                                  19    Existing_policy_count             Num       8
+                                  20    Miss_due_date_cnt                 Num       8
+                                  21    Complaint                         Num       8
+
+
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                             Churn    Frequency    Percent
+                                             ------------------------------
+                                             0               17     70.83
+                                             1                7     29.17
+
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     5
+
+                                                   The FREQ Procedure
+
+                                             Churn    Frequency    Percent
+                                             ------------------------------
+                                             0               39     69.64
+                                             1               17     30.36
+
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     6
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.TRAIN      
+                                      Response Variable          Churn           
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        56
+                                         Number of Observations Used        56
+
+                                                    Response Profile            
+                                            Probability modeled is Churn='1'    
+
+                                        Ordered Value  Churn     Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      17
+                                                    2  0                      39
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                70.752                    83.239
+                                  SC                 72.778                   105.517
+                                  -2 Log L           68.752                    61.239
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      7.5138        10      0.6762
+                                   Score                 7.0128        10      0.7242
+                                   Wald                  6.0946        10      0.8073
+
+                                       Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter                   DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                 --------------------  --------  --------  --------------  ---------------  ----------
+                 Intercept                    1   -0.4474          2.8140           0.0253      0.8737
+                 Age                          1   -0.0271          0.0321           0.7102      0.3994
+                 Cust_Tenure                  1    0.0698          0.0443           2.4855      0.1149
+                 Overall_cust_satisfa         1   -0.1737          0.2508           0.4795      0.4886
+                 CC_Satisfation_score         1    0.0142          0.2134           0.0044      0.9470
+                 Cust_Income                  1  -1.17E-5        2.484E-5           0.2202      0.6389
+                 Agent_Tenure                 1   0.00743          0.0524           0.0201      0.8872
+                 YTD_contact_cnt              1   -0.0189          0.0291           0.4210      0.5165
+                 Due_date_day_cnt             1    0.0521          0.0470           1.2243      0.2685
+                 Existing_policy_coun         1    0.1403          0.2304           0.3709      0.5425
+                 Miss_due_date_cnt            1   -0.0958          0.2154           0.1977      0.6566
+
+                                                  Odds Ratio Estimates                      
+
+                                                                  95% Wald Confidence Limits
+                            Effect                Point Estimate                            
+                            --------------------  --------------  ------------  ------------
+                            Age                            0.973         0.914         1.037
+                            Cust_Tenure                    1.072         0.983         1.170
+                            Overall_cust_satisfa           0.841         0.514         1.374
+                            CC_Satisfation_score           1.014         0.668         1.541
+                            Cust_Income                    1.000         1.000         1.000
+                            Agent_Tenure                   1.007         0.909         1.116
+                            YTD_contact_cnt                0.981         0.927         1.039
+                            Due_date_day_cnt               1.053         0.961         1.155
+                            Existing_policy_coun           1.151         0.733         1.807
+                            Miss_due_date_cnt              0.909         0.596         1.386
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      73.6  Somers' D     0.472
+                             Percent Discordant      26.4  Gamma         0.472
+                             Percent Tied             0.0  Tau-a         0.203
+                             Pairs                    663  c             0.736
+
+                                       Partition for the Hosmer and Lemeshow Test        
+
+                                                       Churn = 1           Churn = 0
+                                  Group     Total  Observed  Expected  Observed  Expected
+                               --------  --------  --------  --------  --------  --------
+                                      1         6         0      0.45         6      5.55
+                                      2         6         0      0.82         6      5.18
+                                      3         6         1      1.03         5      4.97
+                                      4         6         1      1.28         5      4.72
+                                      5         6         3      1.72         3      4.28
+                                      6         6         4      2.03         2      3.97
+                                      7         6         0      2.29         6      3.71
+                                      8         6         4      2.61         2      3.39
+                                      9         8         4      4.76         4      3.24
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square        DF  Pr > ChiSq
+                                        ----------  --------  ----------
+                                           11.0418         7      0.1368
+

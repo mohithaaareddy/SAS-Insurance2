@@ -1,0 +1,28 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for Life+Insurance+Dataset.csv */
+5          data Life_Insurance_data;
+6              infile datalines;
+7              input CustID Churn Cust_Tenure Age Payment_Period :$12. Gender :$6. Cust_Designation :$10. Mobile_num Overall_cust_satisfation_score Product :$10. CC_Satisfation_score EducationField :$16. Cust_MaritalStatus :$10. Cust_Income Agent_Tenure YTD_contact_cnt Due_date_day_cnt Existing_policy_count Miss_due_date_cnt Complaint;
+8          datalines;
+89         ;
+90         run;
+NOTE: DATA WORK.LIFE_INSURANCE_DATA
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: The data set WORK.LIFE_INSURANCE_DATA has 80 observations and 20 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+91
+92         /*Question8: Check correlation of all numerical variables before building model,
+93         because we cannot add correlated variables in model?*/
+94         proc corr data=Life_Insurance_data NOPROB;
+95         var Age Cust_Tenure Overall_cust_satisfation_score CC_Satisfation_score Cust_Income Agent_Tenure
+96         YTD_contact_cnt Due_date_day_cnt Existing_policy_count Miss_due_date_cnt ;
+97         run;
+NOTE: PROC CORR data=WORK.LIFE_INSURANCE_DATA
+

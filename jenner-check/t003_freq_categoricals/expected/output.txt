@@ -1,0 +1,47 @@
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                        Payment_Period    Frequency    Percent
+                                        ---------------------------------------
+                                        Half_Yearly              24     30.00
+                                        Monthly                  15     18.75
+                                        Quarterly                17     21.25
+                                        Yearly                   24     30.00
+
+                                           Product     Frequency    Percent
+                                           ---------------------------------
+                                           Basic              26     32.50
+                                           Gold               23     28.75
+                                           Platinum           12     15.00
+                                           Silver             19     23.75
+
+                                        EducationField    Frequency    Percent
+                                        ---------------------------------------
+                                        Engineer                 19     23.75
+                                        Graduate                 19     23.75
+                                        Post_Graduate            24     30.00
+                                        Under_Graduate           18     22.50
+
+                                            Gender    Frequency    Percent
+                                            -------------------------------
+                                            Female           32     40.00
+                                            Male             48     60.00
+
+                                       Cust_Designation    Frequency    Percent
+                                       -----------------------------------------
+                                       AVP                        20     25.00
+                                       Executive                  20     25.00
+                                       Manager                    23     28.75
+                                       VP                         17     21.25
+
+                                      Cust_MaritalStatus    Frequency    Percent
+                                      -------------------------------------------
+                                      Divorced                     28     35.00
+                                      Married                      29     36.25
+                                      Single                       23     28.75
+
+                                           Complaint    Frequency    Percent
+                                           ----------------------------------
+                                           0                   35     43.75
+                                           1                   45     56.25

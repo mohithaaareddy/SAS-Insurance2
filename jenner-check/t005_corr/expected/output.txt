@@ -1,0 +1,37 @@
+                                                   The Jenner System             04:23 Saturday, November 28, 2026     1
+
+                                                   The CORR Procedure
+
+10  Variables:  Age      Cust_Tenure Overall_cust_satisfation_score CC_Satisfation_score Cust_Income Agent_Tenure YTD_contact_cnt Due_date_day_cnt Existing_policy_count Miss_due_date_cnt
+
+
+                                                   Simple Statistics
+
+        Variable                               N         Mean      Std Dev         Sum      Minimum      Maximum
+
+        Age                                   80     40.87500     11.59810        3270     21.00000     60.00000
+        Cust_Tenure                           80     13.70000      8.14955        1096      1.00000     30.00000
+        Overall_cust_satisfation_score        80      2.86250      1.42086   229.00000      1.00000      5.00000
+        CC_Satisfation_score                  80      2.78750      1.49000   223.00000      1.00000      5.00000
+        Cust_Income                           80  39450.42500  13628.43238     3156034  16257.00000  59596.00000
+        Agent_Tenure                          80     11.95000      7.16161   956.00000      1.00000     25.00000
+        YTD_contact_cnt                       80     17.63750     11.88579        1411      1.00000     40.00000
+        Due_date_day_cnt                      80     12.16250      7.57318   973.00000      1.00000     25.00000
+        Existing_policy_count                 80      3.60000      1.68087   288.00000      1.00000      6.00000
+        Miss_due_date_cnt                     80      2.47500      1.63796   198.00000      0.00000      5.00000
+
+
+                                                                                        Pearson Correlation Coefficients, N = 80
+
+                                         Age   Cust_Tenure  Overall_cust_satisfation_score  CC_Satisfation_score   Cust_Income  Agent_Tenure  YTD_contact_cnt  Due_date_day_cnt  Existing_policy_count  Miss_due_date_cnt
+
+Age                                  1.00000      -0.00522                        -0.04023               0.03873       0.00333       0.11620         -0.05350          -0.08609               -0.18765           -0.09012
+Cust_Tenure                         -0.00522       1.00000                         0.04449               0.09267      -0.06144      -0.17051          0.10850          -0.16451                0.21845           -0.10583
+Overall_cust_satisfation_score      -0.04023       0.04449                         1.00000               0.15942      -0.03362       0.01300          0.15741          -0.03907               -0.28833            0.03386
+CC_Satisfation_score                 0.03873       0.09267                         0.15942               1.00000       0.02560      -0.10184          0.00489          -0.10571                0.00101            0.17673
+Cust_Income                          0.00333      -0.06144                        -0.03362               0.02560       1.00000      -0.26883          0.07209          -0.11369                0.03305           -0.03548
+Agent_Tenure                         0.11620      -0.17051                         0.01300              -0.10184      -0.26883       1.00000         -0.10565           0.16586               -0.14890            0.08730
+YTD_contact_cnt                     -0.05350       0.10850                         0.15741               0.00489       0.07209      -0.10565          1.00000           0.02105               -0.07261           -0.04826
+Due_date_day_cnt                    -0.08609      -0.16451                        -0.03907              -0.10571      -0.11369       0.16586          0.02105           1.00000                0.13047           -0.01753
+Existing_policy_count               -0.18765       0.21845                        -0.28833               0.00101       0.03305      -0.14890         -0.07261           0.13047                1.00000            0.15264
+Miss_due_date_cnt                   -0.09012      -0.10583                         0.03386               0.17673      -0.03548       0.08730         -0.04826          -0.01753                0.15264            1.00000
